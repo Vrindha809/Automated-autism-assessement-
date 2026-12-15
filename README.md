@@ -357,3 +357,15 @@ http://127.0.0.1:5000/
 - The main final analysis is based on the three tabular sections.
 - Video analysis is supplemental and provides additional behavior insight.
 - `main.py` saves results in MySQL and computes overall risk from the latest saved section entries.
+- ---
+
+## Project Contributor
+
+**Vrindha M**
+
+B.Tech – Information Technology
+
+### My Contribution
+- User Interface Design
+- Frontend Development
+- Application Interface Integration
